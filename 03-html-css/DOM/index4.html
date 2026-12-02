@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alternar Mensagem</title>
+</head>
+<body>
+    <p id="mensagem">Esta informação é importante</p>
+    <button id="alternar">Esconder</button>
+
+    <script>
+        const mensagem = document.getElementById("mensagem");
+        const botaoAlterar = document.getElementById("alternar");
+        let visivel = true; // Declaração que estava faltando
+
+        function alternarMensagem() {
+            if (visivel) {
+                mensagem.style.display = "none";
+                botaoAlterar.textContent = "Mostrar";
+                visivel = false;
+            } else {
+                mensagem.style.display = "block";
+                botaoAlterar.textContent = "Esconder";
+                visivel = true;
+            }
+        }
+
+        botaoAlterar.addEventListener("click", alternarMensagem);
+    </script>
+</body>
+</html>

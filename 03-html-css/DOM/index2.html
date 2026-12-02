@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Botao 2</title>
+  <link rel="stylesheet" href="index2.css">
+</head>
+<body>
+  <button id="vermelho">Vermelho</button>
+  <button id="verde">Verde</button>
+
+  <script>
+    const botaVermelho = document.getElementById("vermelho");
+    let vermelhoInvertido = false;
+
+    function alterarVermelho() {
+      if (vermelhoInvertido) {
+        botaVermelho.style.backgroundColor = "red";
+        botaVermelho.style.color = "white";
+        vermelhoInvertido = false;
+      } else {
+        botaVermelho.style.backgroundColor = "white";
+        botaVermelho.style.color = "red";
+        vermelhoInvertido = true;
+      }
+    }
+
+    const botaoVerde = document.getElementById("verde");
+    let verdeInvertido = false;
+
+    function alterarVerde() {
+      if (verdeInvertido) {
+        botaoVerde.style.backgroundColor = "green";
+        botaoVerde.style.color = "white";
+        verdeInvertido = false;
+      } else {
+        botaoVerde.style.backgroundColor = "white";
+        botaoVerde.style.color = "green";
+        verdeInvertido = true;
+      }
+    }
+
+    botaoVerde.addEventListener("click", alterarVerde);
+    botaVermelho.addEventListener("click", alterarVermelho);
+  </script>
+</body>
+</html>

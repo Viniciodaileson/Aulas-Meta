@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha primeira pagina</title>
+</head>
+
+<body>
+<h1 id="titulo">Minha Primeira pagina</h1>
+<button id="botao">alterar titulo</button>  
+
+<script>
+    const titulo = document.getElementById("titulo");
+    const botao = document.getElementById("botao");
+
+    function alterartitulo() {
+        titulo.textContent = "Estou aprendendo DOM"
+    }
+    botao.addEventListener("click", alterartitulo);
+</script>
+</body>
+</html>

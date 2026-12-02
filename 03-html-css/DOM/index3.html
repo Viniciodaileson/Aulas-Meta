@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aluno</title>
+</head>
+<body>
+    <input id="nome" placeholder="Nome do aluno">
+    <button id="mostrar">Mostrar nome</button>
+    <button id="limpar">Limpar</button>
+    <p id="resultado"></p>
+
+    <script>
+        const campoNome = document.getElementById("nome");
+        const botaoMostrar = document.getElementById("mostrar");
+        const botaoLimpar = document.getElementById("limpar");
+        const resultado = document.getElementById("resultado");
+
+        function mostraNome() {
+            const nome = campoNome.value;
+            resultado.textContent = "Aluno: " + nome; 
+        }
+
+        function limparCampos() {
+            campoNome.value = "";
+            resultado.textContent = "";
+        }
+
+        botaoMostrar.addEventListener("click", mostraNome);
+        botaoLimpar.addEventListener("click", limparCampos);
+    </script>
+</body>
+</html>
